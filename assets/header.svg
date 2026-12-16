@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" role="img" aria-labelledby="title desc">
+  <title id="title">Vedhas More · Data Engineering</title>
+  <desc id="desc">Three streams of records join and feed a weekly chart.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop stop-color="#0d1c30"/>
+      <stop offset="1" stop-color="#103642"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.2" fill="#88bbd9" opacity=".2"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="160" rx="12" fill="url(#bg)"/>
+  <rect x="410" width="480" height="160" fill="url(#grid)"/>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+    <text x="40" y="78" font-weight="700" font-size="49" letter-spacing="-1.2" fill="#f5faff">Vedhas More</text>
+    <text x="43" y="117" font-weight="600" font-size="18" letter-spacing="3.5" fill="#74e6d1">DATA ENGINEERING</text>
+  </g>
+  <g fill="none" stroke-width="2.5" stroke-linecap="round">
+    <path d="M458 40H540C575 40 570 80 610 80" stroke="#7faff4"/>
+    <path d="M428 80H681" stroke="#5fdfcc"/>
+    <path d="M480 120H540C575 120 570 80 610 80" stroke="#91b7ed"/>
+    <path d="M666 74L674 80L666 86" stroke="#5fdfcc"/>
+  </g>
+  <g fill="#a8caff">
+    <circle cx="458" cy="40" r="5"/><circle cx="510" cy="40" r="5"/>
+    <circle cx="480" cy="120" r="5"/><circle cx="533" cy="120" r="5"/>
+  </g>
+  <g fill="#6ae4cf">
+    <circle cx="428" cy="80" r="5"/><circle cx="465" cy="80" r="5"/><circle cx="521" cy="80" r="5"/>
+    <rect x="596" y="66" width="28" height="28" rx="6" transform="rotate(45 610 80)" stroke="#0f3440" stroke-width="4"/>
+  </g>
+  <path d="M696 119H854" stroke="#6799a7" stroke-width="2"/>
+  <g fill="#6ae4cf">
+    <rect x="701" y="83" width="13" height="31" rx="3" fill="#82b1eb"/>
+    <rect x="723" y="66" width="13" height="48" rx="3"/>
+    <rect x="745" y="104" width="13" height="10" rx="3" fill="none" stroke="#96bac7" stroke-dasharray="3 2"/>
+    <rect x="767" y="37" width="13" height="77" rx="3" fill="#82b1eb"/>
+    <rect x="789" y="56" width="13" height="58" rx="3"/>
+    <rect x="811" y="45" width="13" height="69" rx="3"/>
+    <rect x="833" y="61" width="13" height="53" rx="3"/>
+  </g>
+</svg>
